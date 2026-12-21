@@ -1,1 +1,25 @@
 # CS_230_OperatingSystems
+
+# The Gaming Room Client and Software Requirements
+
+The client for this project was The Gaming Room. They had an existing Android game called Draw It or Lose It and wanted to expand it so people could play it through a web browser instead of being limited to Android devices. The main goal was to make the game available to people using different operating systems, including Windows, Mac, and mobile devices. There were also some specific requirements that needed to be considered. The application needed to keep track of games, teams, and players without creating duplicate names or mixing up information. Each game, team, and player also needed a unique ID. Another requirement was making sure there was only one GameService object managing the games. The challenge was figuring out how to organize everything so the game could work properly across different devices.
+
+# What I Did Well
+
+I think I did a good job looking at the project from different angles instead of just focusing on getting the game to work. One area I put a good amount of thought into was comparing the operating systems and figuring out which one would make the most sense for The Gaming Room. I looked at the advantages and disadvantages of Mac, Linux, and Windows before settling on Linux as my recommendation for the server. I also think I did well explaining how the different classes would fit together and why using patterns like Singleton and Iterator would be useful. I wanted the document to explain not just what I recommended, but why those choices made sense for this particular application.
+
+# How the Design Document Helped With Development
+
+One thing I took away from working on the design document was how much easier it is to understand a project when you have a plan in front of you. Instead of trying to figure out how everything should work while writing code, the document gave me a starting point. Looking at the relationships between Game, Team, Player, and Entity helped me understand how the information would be organized. It also made the purpose of GameService and the Singleton pattern easier to understand. I found that thinking through these details ahead of time can save a lot of confusion later because you have a better idea of what each part of the program is supposed to do.
+
+# What I Would Revise
+
+If I had the chance to go back and change something, I would probably spend more time on the system architecture section. I explained how the different parts of the application should work, but I think I could have done a better job showing how everything connects. For example, I would add a diagram showing how a player using a browser communicates with the web server, how the Java application handles the game, and how information gets stored in the database. I think having that visual would make the document easier for someone else to follow, especially a developer who was just starting to work on the project.
+
+# Considering the User's Needs
+
+When I was working through the design, I kept the main goal of the client in mind, which was making Draw It or Lose It available to more people. I did not think it made sense to require everyone to download a separate application just to play the game. Having it run through a browser would make it easier for people to join from different devices. I also considered some of the problems players might run into, such as having a slow internet connection, losing connection during a game, or trying to use the game on a smaller phone screen. That is why I recommended having the server manage things like the timer, rounds, and scores instead of relying on each player's device. I think considering the user's needs is important because developers can create something that works from a technical standpoint but still makes things difficult for the people using it. The application needs to work well and make sense from the user's point of view too.
+
+# My Approach to Software Design
+
+Before this project, I probably would have been more focused on the coding side of things and figuring out how to get the program running. Working on this design document showed me that there is quite a bit more to consider before development even begins. My approach in the future would be to start by understanding what the client is asking for and then break those requirements down into smaller parts. I would look at the class structure, how information needs to be stored, what platforms the software needs to support, and any security or networking concerns. I would also continue using UML diagrams to get a better picture of how the different pieces fit together. Something I would pay more attention to next time is thinking about what could go wrong once people actually start using the application, rather than only thinking about how it is supposed to work. Overall, this project helped me see why planning is such an important part of software development. Having a good design in place makes it easier to understand what needs to be built and gives everyone involved a better idea of how to move forward.
